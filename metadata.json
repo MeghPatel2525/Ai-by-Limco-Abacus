@@ -1,0 +1,6 @@
+{
+  "name": "Limco Abacus",
+  "description": "Learn abacus and mental arithmetic with Limco AI Tutor, your personalized educational assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
